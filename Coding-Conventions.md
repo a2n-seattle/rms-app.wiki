@@ -8,7 +8,7 @@
 - ...
 ```
 
-# Pull Request Description Format:
+# Pull Request Description Format
 
 ## Description
 
