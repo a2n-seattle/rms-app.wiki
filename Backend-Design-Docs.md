@@ -31,7 +31,7 @@ _Put this as documentation on top of the class_
 
     * \<Description of what needs to be done for the task\>
 
-    * \<Also write any other concerns that you might have with performing this task\>
+    * \<Also write any other concerns that you might have about the implementation of the task\>
 
 ## Acceptance Criteria
 
