@@ -21,11 +21,11 @@ _Put this as documentation on top of the class_
 
 # What?
 
-<Give a high level description of what the feature is>
+\<Give a high level description of what the feature is\>
 
 # How?
 
-<Give a list of tasks that need to be done to build out the feature>
+\<Give a list of tasks that need to be done to build out the feature\>
 
 ## Acceptance Criteria
 
