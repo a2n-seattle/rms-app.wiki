@@ -31,7 +31,7 @@ _Put this as documentation on top of the class_
 
 | Scenario                                                  | Expected Response                                                  |
 | --------------------------------------------------------- | ------------------------------------------------------------------ |
-| When <a certain input is given>                           | Will <have expected response>                                      |
+| When \<a certain input is given\>                         | Will \<have expected response\>                                    |
 
 _These scenarios should be written up as tests, using the following naming convention:_
 
