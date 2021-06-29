@@ -9,7 +9,7 @@
 
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
-| Parent Task:  | \<Create new [Milestone](https://github.com/gp-seattle/rms-app/milestones/) to organize all sub-tasks under\>  |
+| Milestone:    | \<Create new [Milestone](https://github.com/gp-seattle/rms-app/milestones/) to organize all sub-tasks under\>  |
 | Owner:        | \<Main Owner for the Project\>                                                                                 |
 | Contributors: | \<Other Contributors to the Project\>                                                                          |
 | Reviewer:     | \<Reviewer of the Project Spec\>                                                                               |
