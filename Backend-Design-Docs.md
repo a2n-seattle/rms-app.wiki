@@ -5,15 +5,15 @@
     * AWS Amplify Project: Authentication
     * AWS Amplify Project: Datastore
 
-**WWH Template:**
+**WWH Template: Replace everything in the \<\>**
 
 # Why?
 
-**As a** <the person or role who will benefit from the feature>
+**As a** \<the person or role who will benefit from the feature\>
 
-**I want** <the feature>
+**I want** \<the feature\>
 
-**So that** <the benefit or value of the feature>
+**So that** \<the benefit or value of the feature\>
 
 _Put this as documentation on top of the class_
 
@@ -25,9 +25,14 @@ _Put this as documentation on top of the class_
 
 # How?
 
+<Give a list of tasks that need to be done to build out the feature>
+
 ## Acceptance Criteria
 
-| Scenario                                        | Expected Response                                                            |
-| --------------------------------------------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Scenario                                                  | Expected Response                                                  |
+| --------------------------------------------------------- | ------------------------------------------------------------------ |
+| When <a certain input is given>                           | Will <have expected response>                                      |
+
+_These scenarios should be written up as tests, using the following naming convention:_
+
+_'will \<have expected response\> when \<a certain input is given\>'_
