@@ -1,6 +1,6 @@
 * Sprint 0:
     * Add API Lambda Functions
-* Sprint 1:
+* Sprint 1 / 2:
     * Remove Lowercase Assumption
     * AWS Amplify Project: Authentication
     * AWS Amplify Project: Datastore
