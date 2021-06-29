@@ -25,7 +25,13 @@ _Put this as documentation on top of the class_
 
 # How?
 
-\<Give a list of tasks that need to be done to build out the feature\>
+## Task Breakdown
+
+* [\<Task 1\>](\<Link to Task 1 Issue\>)
+
+    * \<Description of what needs to be done for the task\>
+
+    * \<Also write any other concerns that you might have with performing this task\>
 
 ## Acceptance Criteria
 
