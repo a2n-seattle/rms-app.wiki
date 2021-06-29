@@ -5,7 +5,15 @@
     * AWS Amplify Project: Authentication
     * AWS Amplify Project: Datastore
 
-**WWH Template: Replace everything in the \<\>**
+**WWH Template (Replace everything in the \<\>)**
+
+| Field         | Value                                                                                                          |
+| ------------- | -------------------------------------------------------------------------------------------------------------- |
+| Parent Task:  | \<Create new Parent Task to organize all other tasks under\>                                                   |
+| Owner:        | \<Main Owner for the Project\>                                                                                 |
+| Contributors: | \<Other Contributors to the Project\>                                                                          |
+| Reviewer:     | \<Reviewer of the Project Spec\>                                                                               |
+| Status:       | \<Current Status of the Document. Either: In Progress / In Review / Approved / Rejected\>                      |
 
 # Why?
 
