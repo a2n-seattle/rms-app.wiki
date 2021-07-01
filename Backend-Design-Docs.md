@@ -1,7 +1,7 @@
 * Sprint 0:
     * [AWS Amplify Project: Functions](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Amplify-Functions)
 * Sprint 1 / 2:
-    * Remove Lowercase Assumption
+    * [Remove Lowercase Assumption](https://github.com/gp-seattle/rms-app/wiki/Remove-Lowercase-Limitation)
     * AWS Amplify Project: Authentication
     * AWS Amplify Project: Datastore
 
