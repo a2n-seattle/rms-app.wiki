@@ -21,7 +21,6 @@
 
 ## Tests
 
-- [ONLY FOR BACKEND CHANGE] Dry Run: \<Link to the [GitHub Dry Run](https://github.com/gp-seattle/rms-app/actions) that was triggered.\>
 - \<Manual Test that was Performed\>
 - \<Manual Test that was Performed\>
 - ...
