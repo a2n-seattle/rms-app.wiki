@@ -3,8 +3,8 @@
 ```
 <GH-00 (The Github Ticket Number)>: <Commit Title>
 
-- \<Thing that was changed in commit\>
-- \<Thing that was changed in commit\>
+- <Thing that was changed in commit>
+- <Thing that was changed in commit>
 - ...
 ```
 
