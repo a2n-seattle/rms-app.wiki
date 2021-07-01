@@ -4,7 +4,7 @@
 | Owner:        | Russell Nyrako                                                                                                 |
 | Contributors: |                                                                                                                |
 | Reviewer:     | Jeremy Yau                                                                                                     |
-| Status:       | Approved.                                                                                                      |
+| Status:       | Approved                                                                                                       |
 
 # Why?
 
