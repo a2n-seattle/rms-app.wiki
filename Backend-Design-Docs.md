@@ -1,5 +1,5 @@
 * Sprint 0:
-    * Add API Lambda Functions
+    * [AWS Amplify Project: Functions](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Amplify-Functions)
 * Sprint 1 / 2:
     * Remove Lowercase Assumption
     * AWS Amplify Project: Authentication
