@@ -2,7 +2,7 @@
 
 1. Check in using the :eyes: emoji on the chatbot message.
 
-2. Find the Root Cause for the issue using the Dashboard
+2. Find the Root Cause for the issue using the [Dashboard](https://us-west-2.console.aws.amazon.com/cloudwatch/home?region=us-west-2#dashboards:name=GP-Seattle-RMS)
 
     1. Check Metrics to look for the problematic service.
 
