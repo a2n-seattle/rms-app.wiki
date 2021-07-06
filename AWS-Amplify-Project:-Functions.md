@@ -100,9 +100,31 @@ For each API, we need to:
 
 6. Delete `event.json` and `index.js` from the `src` directory of the amplify function.
 
+    * Optionally create a `test-json` folder and configure different json files that you can test the Lambda function with.
+
 7. Change the `"main"` field in `package.json` to equal `./ts-output/handers/api/<APIName>.js`
 
-8. Add `APIName` to the list in `amplify/backend/resources/scripts/compile-ts.sh`
+8. Modify CloudFormation template
+
+    1. Change the `"handler"` field from `index.handler` to `./ts-output/handlers/api/<APIName>.handler`
+
+    2. Add the following to the PolicyDocument of AmplifyResourcesPolicy:
+
+```
+            {
+                "Effect": "Allow",
+                "Action": [
+                  "cloudwatch:PutMetricData"
+                ],
+                "Resource": "*"
+            },
+```
+
+9. Add `APIName` to the list in `amplify/backend/resources/scripts/compile-ts.sh`
+
+10. Add test for handler
+
+    * Can copy logic in `__tests__/handlers/api/BorrowBatch.test.ts`
 
 ## Acceptance Criteria
 
