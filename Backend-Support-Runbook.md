@@ -16,13 +16,13 @@
 
 3. Propose Mitigating Action in the thread
 
-    1. If no Mitigating Action required, mark chatbot message with a :negative_squared_cross_mark:,
+    1. If no Mitigating Action required, mark chatbot message with a ❎,
 
     2. If code change is required to take Mitigating Action
 
         1. Create a GitHub ticket for the Mitigating Action to track progress on the fix.
 
-        2. Once GitHub ticket is created, comment the link to the Jira ticket in the thread and then mark Issue as Resolved by marking chatbot message with a :white_check_mark:.
+        2. Once GitHub ticket is created, comment the link to the Jira ticket in the thread and then mark Issue as Resolved by marking chatbot message with a ✅.
 
         3. Depending on urgency, code change can be done either immediately, or put into the backlog to be prioritized by the PM.
 
