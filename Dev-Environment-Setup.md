@@ -66,6 +66,19 @@ amplify init
 npm run start
 ```
 
+    b. For `amplify init` command, you may need to finish up the dialogue as such:
+
+```
+? Do you want to use an existing environment? **Yes**
+? Choose the environment you would like to use? **test**
+? Choose your default editor: **Visual Studio Code**
+Using default provider awscloudformation
+? Select the authentication method you want to use: **AWS access keys**
+? accessKeyId: <Access Key Jeremy sent you>
+? secretAccessKey: <Secret Jeremy sent you>
+? region: **us-west-2**
+```
+
 _Make sure that this redirects you to a webpage correctly._
 
 11. Install the Expo Go app on your phone, to allow you to test the application on your phone.
