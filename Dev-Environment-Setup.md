@@ -66,7 +66,7 @@ amplify init
 npm run start
 ```
 
-    b. For amplify init command, you may need to finish up the dialogue as such:
+b. For amplify init command, you may need to finish up the dialogue as such:
 
 ```
 ? Do you want to use an existing environment? **Yes**
