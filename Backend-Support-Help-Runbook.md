@@ -12,4 +12,4 @@
 
     1. If the root cause is a bug on our end, mark the slack message with a 🚨 emoji.
 
-    2, Otherwise if it's just a request for guidance, mark the slack message with a ℹ️ emoji.
+    2. Otherwise if it's just a request for guidance, mark the slack message with a ℹ️ emoji.
