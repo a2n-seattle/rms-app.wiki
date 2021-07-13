@@ -40,7 +40,7 @@ See [Amplify website](https://docs.amplify.aws/lib/auth/social/q/platform/js#ama
 
 2. Implement logic to redirect user to Google login.
 
-3. Store name of user in the App on login.
+3. Store email of user in the App on login.
 
     * Need to check with frontend team about where to store this. Either local storage or in the cache.
 
