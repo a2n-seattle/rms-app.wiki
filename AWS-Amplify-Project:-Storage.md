@@ -38,8 +38,8 @@ Essentially, we would onboard onto Amplify Storage, so that we are able to uploa
   * This allows the frontend to supply the filename of the image being uploaded. (Side Note: Frontend would need to create separate logic to create a random photo filename, to be able to supply to S3, or maybe S3 will figure it out for them??? ¯\\\_(ツ)\_/¯)
 * Add ability to specify the `photo` filename field in the `AddItem` API. (1)
   * Don't really need to implement the ability for the router to do this, since photos don't make sense in the context of the router. Could though.
-* Create new `UpdatePhoto` API to update the filename of the `photo`.
-* [Low Priority / Frontend] Logic to delete picture of the item on `DeleteItem`
+* Create new `UpdatePhoto` API to update the filename of the `photo`. (2)
+* [Nice to Have / Frontend] Logic to delete picture of the item on `DeleteItem`
   * Alternative is to create a Lambda function to delete orphaned photos and have this Lambda function run once every month.
     * Alternative might be better, since we can then reuse photos if we accidentally delete an item or something.
 
