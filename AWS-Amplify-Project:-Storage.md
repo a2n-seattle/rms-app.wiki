@@ -1,7 +1,7 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | Milestone:    | [Milestone](https://github.com/gp-seattle/rms-app/milestone/6)                                                 |
-| Owner:        | ¯\_(ツ)_/¯                                                                                                     |
+| Owner:        | ¯\\_(ツ)_/¯                                                                                                    |
 | Contributors: |                                                                                                                |
 | Reviewer:     | Jeremy Yau                                                                                                     |
 | Status:       | In Progress                                                                                                    |
@@ -35,7 +35,7 @@ Essentially, we would onboard onto Amplify Storage, so that we are able to uploa
 * Initiate Amplify Storage (0)
 * Add `photo` string field in the the `items` table. (0)
   * Leave this field as optional
-  * This allows the frontend to supply the filename of the image being uploaded. (Side Note: Frontend would need to create separate logic to create a random photo filename, to be able to supply to S3, or maybe S3 will figure it out for them??? ¯\_(ツ)_/¯)
+  * This allows the frontend to supply the filename of the image being uploaded. (Side Note: Frontend would need to create separate logic to create a random photo filename, to be able to supply to S3, or maybe S3 will figure it out for them??? ¯\\_(ツ)_/¯)
 * Add ability to specify the `photo` filename field in the `AddItem` API. (1)
   * Don't really need to implement the ability for the router to do this, since photos don't make sense in the context of the router. Could though.
 * Create new `UpdatePhoto` API to update the filename of the `photo`.
