@@ -1,7 +1,7 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | Milestone:    | [Milestone](https://github.com/gp-seattle/rms-app/milestone/6)                                                 |
-| Owner:        | Russell Nyrako                                                                                                 |
+| Owner:        | ¯\_(ツ)_/¯                                                                                                     |
 | Contributors: |                                                                                                                |
 | Reviewer:     | Jeremy Yau                                                                                                     |
 | Status:       | In Progress                                                                                                    |
