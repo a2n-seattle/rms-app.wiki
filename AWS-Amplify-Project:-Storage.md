@@ -1,6 +1,6 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
-| Milestone:    | \<Create new [Milestone](https://github.com/gp-seattle/rms-app/milestones/) to organize all sub-tasks under\>  |
+| Milestone:    | [Milestone](https://github.com/gp-seattle/rms-app/milestone/6)                                                 |
 | Owner:        | Russell Nyrako                                                                                                 |
 | Contributors: |                                                                                                                |
 | Reviewer:     | Jeremy Yau                                                                                                     |
