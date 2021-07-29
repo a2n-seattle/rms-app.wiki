@@ -4,6 +4,9 @@
     * [Remove Lowercase Assumption](https://github.com/gp-seattle/rms-app/wiki/Remove-Lowercase-Limitation)
     * [AWS Amplify Project: Authorization](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Authorization)
     * [AWS Amplify Project: Datastore](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Datastore)
+* Sprint 3:
+    * [Auto Generate Item ID](https://github.com/gp-seattle/rms-app/wiki/Auto-Generate-Item-ID)
+    * [AWS Amplify Project: Storage](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Storage)
 
 **WWH Template (Replace everything in the \<\>)**
 
