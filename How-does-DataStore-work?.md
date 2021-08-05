@@ -1,6 +1,6 @@
 TL;DR
 
-Call the .query() function on DataStore to do Reads.
+Call the .query() function on DataStore to do Reads (read from the database).
 
 - Import the DataStore API in any file you want to do Reads (Queries) from the Database
 ```
@@ -20,7 +20,7 @@ import { DataStore } from 'aws-amplify';
   }
 }
 ```
-This should be the response:
+This should be the response (not exact here, just an idea):
 ```
 {
   "data": {
@@ -45,7 +45,9 @@ This should be the response:
 ```
 
 - See here for more info on GraphQL (though you shouldn't have to know much besides what responses will look like): https://graphql.org/learn/queries/
+
 - Here's a link on working with JSONs if you're not familiar with it: https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON
+
 - See here for an example React Native App that calls DataStore. Note that any "mutations" (Update, Delete) operations they do through calling DataStore is not something we will be using. https://docs.amplify.aws/lib/datastore/examples/q/platform/js
 
 (NOT CURRENTLY SUPPORTED). Maybe we will support querying for a row in a table by the ID of that row in the future. Here is how you do it: https://docs.amplify.aws/lib/datastore/data-access/q/platform/js#querying-for-a-single-item
