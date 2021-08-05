@@ -24,12 +24,14 @@ https://drive.google.com/file/d/1Mu0xZuEjzzCdU3A1Mcu4E2JUOsYkOxA2/view?usp=shari
 
 ## TL;DR
 
-**What do I need to know as a frontend dev?**
+### What do I need to know as a frontend dev?
 1. Call API endpoints (Amplify API Lambda Functions) to do Writes (Create, Update, Delete)
 2. Call the .query() function on DataStore to do Reads.
 3. Data is stored in tables. What columns (fields) each table has is defined by the GraphQL Schema. Look at the schema.graphql file to figure out what fields your data will have, and hence what you can do with your data/what data you want, when you retrieve it 
 
-**How do I do that?**
+### How do I do that?
+
+**For reading data**
 
 1. Import the DataStore API in any file you want to do Reads (Queries) from the Database
 ```
