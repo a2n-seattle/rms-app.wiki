@@ -16,17 +16,13 @@
 
 # What?
 
-Right now, there’s no way for users to reserve items ahead of time, potentially leading to items being unavailable when they are needed. We want to create a reservation system by creating a new scheduling schema and associated APIs, so that the frontend can call the APIs.
+Right now, there’s no way for users to reserve items ahead of time, potentially leading to items being unavailable when they are needed. **We want to create a reservation system by creating a new scheduling schema and associated APIs, so that the frontend can call the APIs and the user can access a scheduling feature**
 
 We want the frontend to be able to do CRUD operations for this new scheduling table as well, so will have associated APIs for each. We will prioritize implementing CRD operations.
 
 # How?
 
 ## Task Breakdown
-
-    * \<Description of what needs to be done for the task\>
-
-    * \<Also write any other concerns that you might have about the implementation of the task\>
 
 1. Create TypeScript Schedule Schema (\<Link to Task 1 Issue\>)
     * Add schedule table to TypeScript schema. It should have the following fields:
