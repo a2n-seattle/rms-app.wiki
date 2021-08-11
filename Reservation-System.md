@@ -3,10 +3,10 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | Milestone:    | \<Create new [Milestone](https://github.com/gp-seattle/rms-app/milestones/) to organize all sub-tasks under\>  |
-| Owner:        | \<Main Owner for the Project\>                                                                                 |
-| Contributors: | \<Other Contributors to the Project\>                                                                          |
-| Reviewer:     | \<Reviewer of the Project Spec\>                                                                               |
-| Status:       | \<Current Status of the Document. Either: In Progress / In Review / Approved / Rejected\>                      |
+| Owner:        | Johnny Chen, Russel Nyrako                                                                         |
+| Contributors: | Johnny Chen, Russel Nyrako                                                                          |
+| Reviewer:     | Jeremy Yau                                                                               |
+| Status:       | In Progress                 |
 
 # Why?
 
