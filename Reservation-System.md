@@ -3,10 +3,10 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | Milestone:    | \<Create new [Milestone](https://github.com/gp-seattle/rms-app/milestones/) to organize all sub-tasks under\>  |
-| Owner:        | Johnny Chen, Russel Nyrako                                                                         |
-| Contributors: | Johnny Chen, Russel Nyrako                                                                          |
-| Reviewer:     | Jeremy Yau                                                                               |
-| Status:       | In Progress                 |
+| Owner:        | Johnny Chen, Russel Nyrako                                                                                     |
+| Contributors: | Johnny Chen, Russel Nyrako                                                                                     |
+| Reviewer:     | Jeremy Yau                                                                                                     |
+| Status:       | In Progress                                                                                                    |
 
 # Why?
 
