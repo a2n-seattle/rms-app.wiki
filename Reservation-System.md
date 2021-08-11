@@ -10,15 +10,11 @@
 
 # Why?
 
-**As a** \<the person or role who will benefit from the feature\>
+**As a** user
 
-**I want** \<the feature\>
+**I want** to reserve a item beforehand
 
-**So that** \<the benefit or value of the feature\>
-
-_Put this as documentation on top of the class_
-
-<If Necessary, insert further narrative of what the current behavior is, and why it is painful>
+**So that** other people won't take the item unknowingly.
 
 # What?
 
