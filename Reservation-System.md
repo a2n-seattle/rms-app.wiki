@@ -3,8 +3,8 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | Milestone:    | \<Create new [Milestone](https://github.com/gp-seattle/rms-app/milestones/) to organize all sub-tasks under\>  |
-| Owner:        | Johnny Chen, Russel Nyrako                                                                                     |
-| Contributors: | Johnny Chen, Russel Nyrako                                                                                     |
+| Owner:        | Johnny Chen, Russell Nyarko                                                                                     |
+| Contributors: | Johnny Chen, Russell Nyarko                                                                                     |
 | Reviewer:     | Jeremy Yau                                                                                                     |
 | Status:       | In Progress                                                                                                    |
 
@@ -12,7 +12,7 @@
 
 **As a** user
 
-**I want** to reserve a item beforehand
+**I want** to reserve an item beforehand
 
 **So that** other people won't take the item unknowingly.
 
