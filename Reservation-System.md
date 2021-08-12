@@ -28,7 +28,7 @@ We want the frontend to be able to do CRUD operations for this new scheduling ta
     * Add schedule table to TypeScript schema. It should have the following fields:
         * Unique ID for each Reservation: ID!
         * Who's reserving it (email): String!
-        * What they're trying to reserve (ID of each item): [String!]!
+        * What they're trying to reserve (ID of each item): String!
         * Reservation start date time: AWSDateTime!
         * Reservation end date time: AWSDateTime!
         * Optional reservation message: String
