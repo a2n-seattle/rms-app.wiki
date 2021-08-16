@@ -1,6 +1,6 @@
 | Field         | Value                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
-| Milestone:    | \<[Milestone](https://github.com/gp-seattle/rms-app/milestones)  |
+| Milestone:    | [Milestone](https://github.com/gp-seattle/rms-app/milestones)  |
 | Owner:        | Johnny Chen, Russell Nyarko                                                                                     |
 | Contributors: | Johnny Chen, Russell Nyarko                                                                                     |
 | Reviewer:     | Jeremy Yau                                                                                                     |
