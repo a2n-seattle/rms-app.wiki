@@ -60,6 +60,10 @@ We want the frontend to be able to do CRUD operations for this new scheduling ta
     * Delete the row from the schedule table using ID
         * See ```DeleteItem.ts``` for example
 
+5. Implement the ```GetReservation``` API
+
+6. Implement the ```UpdateReservation``` API
+
 ## Acceptance Criteria
 
 | Scenario                                                        | Expected Response                                                       |
