@@ -50,7 +50,8 @@ We want the frontend to be able to do CRUD operations for this new scheduling ta
         * Check for items. Fail message should list what items are not available and what times they are reserved for
     * Generate random reservation ID (figure out a good way to do this. Can reuse generate random ID code). Check if generated reservation ID is unique
     * Put all data into Schedule table. Update “schedule” array in associated Items table entry
-        * See ```AddItem.ts``` for examples
+    * If the reservation was successful, return the reservation ID to the user
+    * See ```AddItem.ts``` for examples
 
 4. Implement the ```DeleteReservation``` API
     * The function should accept the reservationID
