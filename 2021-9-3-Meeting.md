@@ -40,6 +40,13 @@
 3. Rethink categories. Look at how Notion does categories for tables and see if you like it (User can input custom categories, but will show existing tags users create). (Note: Frontend can do this. Be sure to ask Frontend if they can do something before vetoing ideas).
 
 ## Frontend
-1. https://github.com/gp-seattle/rms-app/discussions/208
+1. Display the borrower on item profile page
+2. Implementing logic to create reservation on borrow. Put reservation id on borrower field in items table.
+3. Implement calendar (pending UX Design).
+4. Implement custom categories (pending UX Design).
 
 ## Backend
+1. Add API to modify reservation time (start time, end time). Can be single API or multiple. (Gavin prefers single API).
+2. Implementing "last borrowed" column in the items table. Points to id of last schedule on item chronologically closest to present, not in future. On return: overwrite the last schedule with the schedule associated with the return you are making. Delete the previous schedule table row to clean it up (schedule table for reservations made in the past (end time before today) should only contain 1 entry for each item max).
+3. Implement reoccurring reservations
+4. Implement picture storage (pending UX design)
