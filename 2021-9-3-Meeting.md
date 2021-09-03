@@ -31,7 +31,7 @@
   - Need to wait for a bit on what UX wants. Jeremy has ideas.
 
 - Categories: What ones should we define?
-  - no enums, move to custom catagories
+  - no enums, move to custom categories
   - Notion has good example
 
 # Action Items
