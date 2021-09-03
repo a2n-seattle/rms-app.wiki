@@ -40,6 +40,6 @@
 3. Rethink categories. Look at how Notion does categories for tables and see if you like it (User can input custom categories, but will show existing tags users create). (Note: Frontend can do this. Be sure to ask Frontend if they can do something before vetoing ideas).
 
 ## Frontend
-1. 
+1. https://github.com/gp-seattle/rms-app/discussions/208
 
 ## Backend
