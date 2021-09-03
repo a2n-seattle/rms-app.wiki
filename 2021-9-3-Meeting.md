@@ -13,10 +13,13 @@
   - History table: Can modify to "who borrowed it last" instead of keeping it as a complete record of all borrows and returns
     - becomes a pointer to the row in the schedule table which is the last "borrow" for an item
 
-
 - UX Team: Can we have a calendar view of reservations for an item show up on the page for that item? Show 1 week at a time of what time the item is being reserved. And then can scroll down week by week.
 
-- Frontend: (LOW PRIORITY) Notifications for "you have a reservation starting soon" and "you have a reservation ending soon." Look into background tasks (app should run in background to certain extent). Prob some way to schedule notifications and if you return the item, delete the notification.
+- Backend: Feature for "reoccurring reservation."
+  - Imagine a Linked List of reoccurring reservation nodes. Add a "next reservation" column, refers to next "reservationId." (field type string, points to another row in the schedule table). Have API called "ModifyReoccuringReservation". When you call it, can make X < 10 number of reoccurrence of a reservation. (Assuming you reserve same set of items for a meeting i.e. event).
+  - Delete reservation becomes complicated because can run into case of trying to delete one of a reoccurring reservation: "you are removing the middle of a node in a liked list." Need to jump around rows and reconnect pointers (change the reservation id rows of correct reservation.
+
+- Frontend: (LOW PRIORITY) Notifications for "you have a reservation starting soon" and "you have a reservation ending soon." Look into background tasks (app should run in background to certain extent). Prob some way to schedule notifications and if you return the item, delete the notification. Do email, push, text notifications? See how people use the app after we release.
 
 - Auto return system would mess things up (return things when time is up). 
   - **Note: Is this how things UX has set up? Why is this feature being brought up**
@@ -26,3 +29,13 @@
 
 - How do we implement picture storage on backend? 
   - Need to wait for a bit on what UX wants. Jeremy has ideas.
+
+- "Categories:" What ones should we define?
+  - 
+
+# Action Items
+##UX
+1. Calendar view showing reservations. Displays 1 week at a time (can scroll to next week).
+##Frontend
+
+##Backend
