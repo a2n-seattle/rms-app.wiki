@@ -30,8 +30,9 @@
 - How do we implement picture storage on backend? 
   - Need to wait for a bit on what UX wants. Jeremy has ideas.
 
-- "Categories:" What ones should we define?
-  - 
+- Categories: What ones should we define?
+  - no enums, move to custom catagories
+  - Notion has good example
 
 # Action Items
 ## UX
