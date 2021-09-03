@@ -6,7 +6,17 @@
     - Easy part: can just display borrower email. 
     - Hard part: 
   - Gavin: UX Team says, when you borrow item, you can create a reservation for the period of time you intend to borrow it. Can tell people how long you plan to use the thing.
-  - 
+  - **TL;DR** Borrower field: you put in reservation id. Reservation contains borrower, start and end time, notes. Frontend: add functionality to see who last borrowed the item. Use History table to do this.
+
+  - TTL Column for History and schedule table: EX if it gets past 90 days, it deletes itself (DDB can take care of this). Can add stipulation: If it is the last/only remaining borrow for an item, don't delete it.
+
+  - History table: Can modify to "who borrowed it last" instead of keeping it as a complete record of all borrows and returns
+    - becomes a pointer to the row in the schedule table which is the last "borrow" for an item
+
+
+- UX Team: Can we have a calendar view of reservations for an item show up on the page for that item? Show 1 week at a time of what time the item is being reserved. And then can scroll down week by week.
+
+- Frontend: (LOW PRIORITY) Notifications for "you have a reservation starting soon" and "you have a reservation ending soon." Look into background tasks (app should run in background to certain extent). Prob some way to schedule notifications and if you return the item, delete the notification.
 
 - Auto return system would mess things up (return things when time is up). 
   - **Note: Is this how things UX has set up? Why is this feature being brought up**
