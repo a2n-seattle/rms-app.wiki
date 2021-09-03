@@ -34,8 +34,12 @@
   - 
 
 # Action Items
-##UX
+## UX
 1. Calendar view showing reservations. Displays 1 week at a time (can scroll to next week).
-##Frontend
+2. Revisit pictures (how do we want to do them).
+3. Rethink categories. Look at how Notion does categories for tables and see if you like it (User can input custom categories, but will show existing tags users create). (Note: Frontend can do this. Be sure to ask Frontend if they can do something before vetoing ideas).
 
-##Backend
+## Frontend
+1. 
+
+## Backend
