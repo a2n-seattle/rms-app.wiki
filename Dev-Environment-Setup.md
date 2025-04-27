@@ -58,7 +58,7 @@
 
 ```
 cd Documents
-git clone https://github.com/gp-seattle/rms-app.git
+git clone https://github.com/a2n-seattle/rms-app.git
 cd rms-app
 npm install
 npm run build
