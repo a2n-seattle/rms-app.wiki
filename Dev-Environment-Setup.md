@@ -70,7 +70,7 @@ b. For amplify init command, you may need to finish up the dialogue as such:
 
 ```
 ? Do you want to use an existing environment? **Yes**
-? Choose the environment you would like to use? **test**
+? Choose the environment you would like to use? **alpha**
 ? Choose your default editor: **Visual Studio Code**
 Using default provider awscloudformation
 ? Select the authentication method you want to use: **AWS access keys**
