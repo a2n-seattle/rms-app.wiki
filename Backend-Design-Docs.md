@@ -1,3 +1,4 @@
+# 2021 RMS
 * Sprint 0:
     * [AWS Amplify Project: Functions](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Functions)
 * Sprint 1 / 2:
@@ -7,6 +8,13 @@
 * Sprint 3:
     * [Auto Generate Item ID](https://github.com/gp-seattle/rms-app/wiki/Auto-Generate-Item-ID)
     * [AWS Amplify Project: Storage](https://github.com/gp-seattle/rms-app/wiki/AWS-Amplify-Project:-Storage)
+
+# 2025 RMS
+* Sprint 1:
+    * Add AI Chatbot to maintain services
+    * Add fields to the main table
+* Sprint 2:
+    * Create User Table & Services
 
 **WWH Template (Replace everything in the \<\>)**
 
