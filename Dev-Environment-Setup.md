@@ -63,7 +63,7 @@ cd rms-app
 npm install
 npm run build
 amplify init
-npm run test:unit
+npm run test
 npm run start
 ```
 
