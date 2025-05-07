@@ -36,7 +36,7 @@
 
 7. Install and Configure the AWS CLI
 
-    a. Follow instructions from website: Installing, updating, and uninstalling the AWS CLI - AWS Command Line Interface 
+    a. Follow instructions from [website](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
 
     b. From a Terminal interface, run `aws configure`
 
