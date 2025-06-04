@@ -1,6 +1,8 @@
 # Guide to creating a new function in Amplify
 
-1. Create new handler function in `amplify/ts-code/src/handlers/api/SomeHandlerFunction.ts`, in the following format: (See other handlers as a example)
+1. Create new api function in `amplify/ts-code/src/api/SomeApiFunction.ts`. See other APIs as examples. Create corresponding unit tests in `amplify/ts-code/__tests__/unit/api/SomeApiFunction.test.ts`
+
+2. Create new handler function in `amplify/ts-code/src/handlers/api/SomeHandlerFunction.ts`, in the following format: (See other handlers as a example)
 
 ```
 import { Handler } from "aws-lambda"
@@ -13,7 +15,7 @@ export const handler: Handler = async (event: SomeApiFunctionInput): Promise<str
 }
 ```
 
-2. Create new unit test for the handler in `amplify/ts-code/__tests__/unit/handlers/api/SomeHandlerFunction.test.ts`
+Create corresponding unit test for the handler in `amplify/ts-code/__tests__/unit/handlers/api/SomeHandlerFunction.test.ts`
 
 3. Create new integration test case for the handler in `amplify/ts-code/__tests__/integration/Amplify.test.ts`
 
@@ -101,3 +103,4 @@ Can test with `npm run build`, to see if `ts-output` gets copied over to `amplif
 
 9. Push the Pull Request! Once the PR goes through, then the GitHub Action [Backend CD](https://github.com/a2n-seattle/rms-app/actions/workflows/backend-cd.yml) will push your new function to AWS!
 
+10. After request is merged, track deployment, make sure that deployment is successful and integration tests successfully run.
